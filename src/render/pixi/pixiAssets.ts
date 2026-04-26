@@ -1,0 +1,18 @@
+export const pixiPalette = {
+  void: 0x14091f,
+  tile: 0x132133,
+  tileAlt: 0x182941,
+  wall: 0x3a263d,
+  wallTop: 0x65404b,
+  frame: 0xd38a27,
+  frameDark: 0x5d2d1c,
+  cyan: 0x35f5ff,
+  cyanSoft: 0x7affff,
+  green: 0x4df16f,
+  gold: 0xffc95b,
+  orange: 0xff8d2d,
+  purple: 0xb95cff,
+  parchment: 0xffe2aa,
+  robotBlue: 0x62d8ff,
+  ink: 0x100b13,
+};
